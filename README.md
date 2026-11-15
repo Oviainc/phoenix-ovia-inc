@@ -1,4 +1,41 @@
 <p align="center">
+<a href="https://github.com/Oviainc/phoenix-ovia-inc">
+    <img src="https://github.com/Arize-ai/phoenix-assets/blob/main/images/socal/github-large-banner-phoenix-v2.jpg?raw=true" width="600px" alt="Ovia Inc — Phoenix banner" />
+</a>
+</p>
+
+# Phoenix — Ovia Inc
+
+> **Phoenix** is the Ovia Inc fork of [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix), Arize's open-source AI observability platform, designed for experimentation, evaluation, and troubleshooting of AI and LLM applications.
+## What this project is
+Phoenix is an open-source AI observability platform designed for experimentation, evaluation, and troubleshooting of AI and LLM applications. It provides tracing, evaluation, datasets, experiments, a playground, prompt management, and a remote MCP server. It is vendor and language agnostic, built on OpenTelemetry.
+
+## Why this project sits in the OVIA collection
+
+Phoenix sits in the OVIA collection for observability. Seeing what AI agents and LLM applications actually do is core to the work the collection supports, and Phoenix is the platform that traces, evaluates, and troubleshoots those applications, from prompts and traces through datasets and experiments.
+
+## Story
+
+Phoenix was selected from the OVIA standing shortlist and approved on November 15, 2026. The project was chosen on the strength of its own material: Arize's open-source AI observability platform for experimentation, evaluation, and troubleshooting, built on OpenTelemetry and vendor and language agnostic. This fork preserves that project in the OVIA collection, with the upstream content below unchanged.
+
+## OVIA modifications
+
+Forked from [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) on November 15, 2026.
+
+OVIA modifications are limited to this README section and repository metadata unless stated otherwise.
+
+The code is unchanged from the fork point.
+
+Credit remains with the upstream authors, and the licence is preserved: Elastic License 2.0 (ELv2).
+
+---
+
+
+
+
+
+
+<p align="center">
     <a target="_blank" href="https://phoenix.arize.com" style="background:none">
         <img alt="phoenix banner" src="https://github.com/Arize-ai/phoenix-assets/blob/main/images/socal/github-large-banner-phoenix-v2.jpg?raw=true" width="auto" height="auto"></img>
     </a>
