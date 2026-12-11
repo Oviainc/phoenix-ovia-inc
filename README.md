@@ -28,6 +28,22 @@ The code is unchanged from the fork point.
 
 Credit remains with the upstream authors, and the licence is preserved: Elastic License 2.0 (ELv2).
 
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout en bout. Phoenix est la plateforme ouverte d'observabilité pour l'intelligence artificielle d'Arize, conçue pour l'expérimentation, l'évaluation et le dépannage des applications d'intelligence artificielle et de grands modèles de langage, construite sur OpenTelemetry. Nous maintenons ce fork pour évaluer la traçabilité, l'évaluation et le dépannage de ces applications, des invites et des traces jusqu'aux jeux de données et aux expériences. Le crédit du projet revient aux auteurs en amont et la licence Elastic License 2.0 (ELv2) est préservée. Une édition française du README en amont est liée dans le corps en amont ci-dessous.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. Phoenix es la plataforma abierta de observabilidad para la inteligencia artificial de Arize, diseñada para la experimentación, la evaluación y la resolución de problemas de aplicaciones de inteligencia artificial y de grandes modelos de lenguaje, construida sobre OpenTelemetry. Mantenemos este fork para evaluar la trazabilidad, la evaluación y la resolución de problemas de estas aplicaciones, desde las instrucciones y los rastros hasta los conjuntos de datos y los experimentos. El crédito del proyecto corresponde a los autores originales y se conserva la licencia Elastic License 2.0 (ELv2). Una edición en español del README original está enlazada en el cuerpo original a continuación.
+
+### Modifications and sync
+
+Modifications by Ovia Inc are documentation only: the header at the top of this README, expanded on December 11, 2026 with the studio definition and the French and Spanish editions above. No upstream code was changed in this pass, and no fork code was diverged. Sync status at this pass, verified December 11, 2026 by cross-repository compare: diverged, ahead 2 commits and behind upstream by 304 commits. No sync was applied in this pass; a reviewed sync is the recommendation.
+
 ---
 
 
